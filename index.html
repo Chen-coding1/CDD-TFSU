@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Vibe Coding 学习站</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;500;700;800&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <div class="page-shell">
+    <header class="hero" id="top">
+      <nav class="topbar">
+        <div class="brand">
+          <span class="brand-mark">VC</span>
+          <div>
+            <p class="eyebrow">Learning Studio</p>
+            <h1>Vibe Coding 学习站</h1>
+          </div>
+        </div>
+        <div class="nav-links">
+          <a href="#skills">Skills</a>
+          <a href="#path">学习路径</a>
+          <a href="#cases">案例</a>
+          <a href="#tools">工具</a>
+        </div>
+      </nav>
+
+      <section class="hero-content">
+        <div class="hero-copy">
+          <p class="kicker">从环境配置到实战交付</p>
+          <h2>把氛围编程学成一套真正可复用的工作流</h2>
+          <p class="hero-text">
+            这不是一页"工具清单"。它把 Skills 的结构化能力与 Vibe Coding 的快速试错方式结合起来，
+            帮你建立从安装、配置、提示、执行到复盘的完整学习闭环。
+          </p>
+          <div class="hero-actions">
+            <a class="button primary" href="#path">开始学习</a>
+            <button class="button secondary" id="focusToggle" type="button">切换专注模式</button>
+          </div>
+          <div class="hero-metrics">
+            <article>
+              <strong>2</strong>
+              <span>核心主线</span>
+            </article>
+            <article>
+              <strong>6+</strong>
+              <span>主流工具</span>
+            </article>
+            <article>
+              <strong>5</strong>
+              <span>课程核查点</span>
+            </article>
+          </div>
+        </div>
+
+        <aside class="hero-panel">
+          <div class="panel-glow"></div>
+          <p class="panel-title">今日学习地图</p>
+          <ul class="timeline">
+            <li><span>01</span> 理解 Skills 为什么比一次性 Prompt 更稳</li>
+            <li><span>02</span> 完成 Codex、Cursor、Trae 等环境准备</li>
+            <li><span>03</span> 通过实战案例建立 AI 编程直觉</li>
+            <li><span>04</span> 用核查点验证你是否真正跑通</li>
+          </ul>
+        </aside>
+      </section>
+    </header>
+
+    <main>
+      <section class="section intro-grid">
+        <article class="info-card accent">
+          <p class="card-tag">Skills 是什么</p>
+          <h3>把知识、流程与模板封装成长期可复用的能力包</h3>
+          <p>
+            Skills 本质上是一个文件夹，内部由说明、脚本、参考资料和素材组成。它把高频任务固化为标准动作，
+            让 AI 输出更稳、更省 token，也更接近真实生产流程。
+          </p>
+        </article>
+        <article class="info-card">
+          <p class="card-tag">Vibe Coding 是什么</p>
+          <h3>先让作品跑起来，再通过交互和反馈持续修正</h3>
+          <p>
+            Vibe Coding 强调快速搭建、快速验证、快速迭代。它不是放弃工程质量，而是先降低启动门槛，
+            再通过工具链和检查点逐步收敛到可交付结果。
+          </p>
+        </article>
+      </section>
+
+      <section class="section" id="skills">
+        <div class="section-head">
+          <p class="eyebrow">Skills</p>
+          <h2>Skills 的结构与作用</h2>
+          <p>一个好的 Skill，不是"写了一段提示词"，而是把任务执行逻辑真正产品化。</p>
+        </div>
+
+        <div class="skills-layout">
+          <article class="structure-card">
+            <div class="folder-tree">
+              <div class="tree-header">标准结构</div>
+              <pre>my-skill/
+├── SKILL.md
+├── scripts/
+├── references/
+└── assets/</pre>
+            </div>
+            <div class="structure-points">
+              <div>
+                <h3>SKILL.md</h3>
+                <p>唯一必需文件，包含 YAML 元数据与 Markdown 指令，是整个 Skill 的执行核心。</p>
+              </div>
+              <div>
+                <h3>Scripts</h3>
+                <p>当任务需要更强确定性时，用脚本承担稳定执行，例如数据处理、文件转换、批量生成。</p>
+              </div>
+              <div>
+                <h3>References</h3>
+                <p>放置 Schema、API 文档、业务规则等材料，供 AI 在需要时按需加载。</p>
+              </div>
+              <div>
+                <h3>Assets</h3>
+                <p>放置模板、字体、图片、样板代码等输出资源，不必全部进上下文。</p>
+              </div>
+            </div>
+          </article>
+
+          <article class="comparison-card">
+            <h3>为什么比临时 Prompt 更有价值</h3>
+            <div class="comparison-table">
+              <div class="row heading">
+                <span>维度</span>
+                <span>临时 Prompt</span>
+                <span>Skill</span>
+              </div>
+              <div class="row">
+                <span>复用性</span>
+                <span>低</span>
+                <span>高</span>
+              </div>
+              <div class="row">
+                <span>一致性</span>
+                <span>易漂移</span>
+                <span>可标准化</span>
+              </div>
+              <div class="row">
+                <span>维护方式</span>
+                <span>靠记忆复制</span>
+                <span>靠目录与文件管理</span>
+              </div>
+              <div class="row">
+                <span>上下文成本</span>
+                <span>每次重写</span>
+                <span>按需加载</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="section" id="tools">
+        <div class="section-head">
+          <p class="eyebrow">Toolchain</p>
+          <h2>Vibe Coding 常见工具矩阵</h2>
+          <p>课程里提到的工具各有定位，关键不是"全都用"，而是知道每个工具在流程中的位置。</p>
+        </div>
+
+        <div class="tool-filters" id="toolFilters">
+          <button class="pill active" data-filter="all" type="button">全部</button>
+          <button class="pill" data-filter="assistant" type="button">AI 编程助手</button>
+          <button class="pill" data-filter="platform" type="button">平台/实验环境</button>
+          <button class="pill" data-filter="agent" type="button">Agent 执行</button>
+        </div>
+
+        <div class="tool-grid">
+          <article class="tool-card" data-category="platform">
+            <p class="tool-type">平台</p>
+            <h3>秒哒</h3>
+            <p>适合快速体验 AI 编程成品生成，降低入门启动门槛。</p>
+          </article>
+          <article class="tool-card" data-category="assistant">
+            <p class="tool-type">AI 编程助手</p>
+            <h3>Trae</h3>
+            <p>偏向轻量上手和项目练习，适合从网页小案例进入节奏。</p>
+          </article>
+          <article class="tool-card" data-category="assistant">
+            <p class="tool-type">AI 编程助手</p>
+            <h3>Cursor</h3>
+            <p>适合以项目为中心推进构建、修改与调试，常见于网页类实战。</p>
+          </article>
+          <article class="tool-card" data-category="assistant">
+            <p class="tool-type">AI 编程助手</p>
+            <h3>Codex</h3>
+            <p>强调技能化与工程协作，适合把一次成功经验沉淀为长期能力。</p>
+          </article>
+          <article class="tool-card" data-category="agent">
+            <p class="tool-type">Agent 工具</p>
+            <h3>Google Antigravity</h3>
+            <p>更适合探索带自动执行特征的交互式工作方式。</p>
+          </article>
+          <article class="tool-card" data-category="agent">
+            <p class="tool-type">Agent 工具</p>
+            <h3>Open Claw</h3>
+            <p>强调端到端执行与平台整合，适合理解"AI 代执行"的产品形态。</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section" id="path">
+        <div class="section-head">
+          <p class="eyebrow">Learning Path</p>
+          <h2>四阶段学习路径</h2>
+          <p>从会装工具，到会写案例，再到能沉淀 Skill，这是入门到上手最短的路径。</p>
+        </div>
+
+        <div class="path-grid">
+          <article class="path-step is-active" data-step="1">
+            <span class="step-index">01</span>
+            <h3>环境准备</h3>
+            <p>注册秒哒，安装 Trae、Cursor、Codex，配置 API Key 与 CC Switch。</p>
+          </article>
+          <article class="path-step" data-step="2">
+            <span class="step-index">02</span>
+            <h3>工具熟悉</h3>
+            <p>理解不同平台和 AI 编辑器的定位，先跑通一个最小案例。</p>
+          </article>
+          <article class="path-step" data-step="3">
+            <span class="step-index">03</span>
+            <h3>案例实战</h3>
+            <p>从天气查询、英语学习、作文润色等项目中建立提示与修正习惯。</p>
+          </article>
+          <article class="path-step" data-step="4">
+            <span class="step-index">04</span>
+            <h3>能力沉淀</h3>
+            <p>把成功流程抽象成 Skill，形成自己可复制的生产方式。</p>
+          </article>
+        </div>
+
+        <div class="path-detail" id="pathDetail">
+          <h3>阶段 01：环境准备</h3>
+          <p>先把软件安装和账号配置做扎实，这是后续一切练习的前提。别急着追求复杂案例，先保证工具能稳定运行。</p>
+        </div>
+      </section>
+
+      <section class="section" id="cases">
+        <div class="section-head">
+          <p class="eyebrow">Practice</p>
+          <h2>课程案例库</h2>
+          <p>案例不是为了炫技，而是帮你快速验证工具链是否顺畅，以及你是否能把需求表达清楚。</p>
+        </div>
+
+        <div class="case-grid">
+          <article class="case-card">
+            <span>秒哒</span>
+            <h3>外语学习小应用</h3>
+            <p>验证从需求输入到前端产出的完整链路，适合首次上手。</p>
+          </article>
+          <article class="case-card">
+            <span>Trae</span>
+            <h3>天气查询网页</h3>
+            <p>练习 API 调用、界面布局和快速修复，适合建立网页思维。</p>
+          </article>
+          <article class="case-card">
+            <span>Cursor</span>
+            <h3>雅思作文批改润色</h3>
+            <p>结合文本处理与交互输入，适合理解 AI 在内容类产品中的价值。</p>
+          </article>
+          <article class="case-card">
+            <span>Codex</span>
+            <h3>英语学习助手</h3>
+            <p>更适合把功能组织成稳定项目，并尝试沉淀工作流。</p>
+          </article>
+          <article class="case-card">
+            <span>Antigravity</span>
+            <h3>英语语法检查助手</h3>
+            <p>通过自动化执行体验 Agent 风格编程与任务流联动。</p>
+          </article>
+          <article class="case-card checklist-card">
+            <span>核查点</span>
+            <h3>5 个完成标准</h3>
+            <ul id="checklist">
+              <li><label><input type="checkbox"> 用秒哒完成一次编程练习</label></li>
+              <li><label><input type="checkbox"> 安装并使用 Trae</label></li>
+              <li><label><input type="checkbox"> 在 Cursor 中完成一个项目</label></li>
+              <li><label><input type="checkbox"> 在 Codex 跑通一次编程任务</label></li>
+              <li><label><input type="checkbox"> 理解云端 Agent 场景，如 Open Claw / DuClaw</label></li>
+            </ul>
+            <p class="progress-text" id="progressText">当前完成 0 / 5</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section resource-section">
+        <div class="section-head">
+          <p class="eyebrow">Resources</p>
+          <h2>参考资源</h2>
+          <p>作为延伸阅读使用，帮助继续完善你的 Skill 与 Vibe Coding 方法论。</p>
+        </div>
+
+        <div class="resource-list">
+          <a class="resource-item" href="https://mp.weixin.qq.com/s/e3LLF4F2HoO8-OexZAQHMw" target="_blank" rel="noreferrer">
+            <strong>微信文章</strong>
+            <span>Skills / Vibe Coding 相关介绍</span>
+          </a>
+          <a class="resource-item" href="https://www.learngraph.online/LearnGraph%201.X/module-24-CC-Skills/24.2%20architecture.html" target="_blank" rel="noreferrer">
+            <strong>LearnGraph</strong>
+            <span>Skills architecture</span>
+          </a>
+          <a class="resource-item" href="https://blog.csdn.net/2301_79350784/article/details/159255570" target="_blank" rel="noreferrer">
+            <strong>CSDN 文章</strong>
+            <span>Skills 结构与使用经验</span>
+          </a>
+          <a class="resource-item" href="https://github.com/anthropics/skills" target="_blank" rel="noreferrer">
+            <strong>Anthropic Skills</strong>
+            <span>官方仓库</span>
+          </a>
+          <a class="resource-item" href="https://skills.sh/" target="_blank" rel="noreferrer">
+            <strong>skills.sh</strong>
+            <span>Skill 聚合入口</span>
+          </a>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <script src="./script.js"></script>
+</body>
+</html>
